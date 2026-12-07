@@ -1,0 +1,30 @@
+{
+  "name": "dsh-dept-bus",
+  "version": "1.0.0",
+  "description": "部门消息总线：让一个部门的 agent 向另一个部门会话投递消息并直接唤起它开工",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fengxiforcy/dsh-dept-bus.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "multi-agent",
+    "collaboration",
+    "dept-bus"
+  ],
+  "license": "MIT",
+  "author": "fengxiforcy"
+}
