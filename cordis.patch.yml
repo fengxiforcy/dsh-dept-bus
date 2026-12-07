@@ -1,0 +1,4 @@
+# dsh-dept-bus bundle patch.
+- insert:
+    - id: dept-bus
+      name: dsh-dept-bus
